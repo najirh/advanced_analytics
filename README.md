@@ -22,4 +22,4 @@ They do **not represent any real organization, company, individual, customer, or
 
 All projects and datasets are created solely for **learning, experimentation, portfolio development, and demonstration purposes**.
 
-> **Disclaimer:** This repository is intended for educational and experimental use only.
+> **Disclaimer:** ℹ️ This repository is intended for educational and experimental use only.
