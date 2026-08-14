@@ -1,0 +1,19 @@
+airline_code,airline_name,country,business_model,cargo_brand
+EK,Emirates,UAE,Full Service,SkyCargo
+FZ,flydubai,UAE,Low Cost,flydubai Cargo
+EY,Etihad Airways,UAE,Full Service,Etihad Cargo
+QR,Qatar Airways,Qatar,Full Service,Qatar Cargo
+SV,Saudia,Saudi Arabia,Full Service,Saudia Cargo
+TK,Turkish Airlines,Türkiye,Full Service,Turkish Cargo
+BA,British Airways,UK,Full Service,IAG Cargo
+LH,Lufthansa,Germany,Full Service,Lufthansa Cargo
+SQ,Singapore Airlines,Singapore,Full Service,SIA Cargo
+AF,Air France,France,Full Service,Air France KLM Martinair Cargo
+KL,KLM,Netherlands,Full Service,Air France KLM Martinair Cargo
+AI,Air India,India,Full Service,Air India Cargo
+6E,IndiGo,India,Low Cost,IndiGo CarGo
+GF,Gulf Air,Bahrain,Full Service,Gulf Air Cargo
+WY,Oman Air,Oman,Full Service,Oman Air Cargo
+MS,EgyptAir,Egypt,Full Service,EgyptAir Cargo
+CX,Cathay Pacific,Hong Kong,Full Service,Cathay Cargo
+ET,Ethiopian Airlines,Ethiopia,Full Service,Ethiopian Cargo
