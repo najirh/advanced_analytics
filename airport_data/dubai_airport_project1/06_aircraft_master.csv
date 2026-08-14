@@ -1,0 +1,421 @@
+aircraft_id,registration,airline_code,airline_name,aircraft_model_code,aircraft_model,manufacturer,aircraft_class,manufacture_year,seat_capacity,max_payload_kg,home_base,ownership_type,active_flag
+AIR10000,A6-EH328,QR,Qatar Airways,B738,Boeing 737-800,Boeing,Narrowbody,2012,189,24717,DEL,Owned,0
+AIR10001,A6-AC323,GF,Gulf Air,B738,Boeing 737-800,Boeing,Narrowbody,2015,189,51118,CAI,Owned,0
+AIR10002,A6-GH559,BA,British Airways,B748F,Boeing 747-8F,Boeing,Freighter,2016,0,137000000,DXB,Owned,1
+AIR10003,A6-CG881,KL,KLM,A21N,Airbus A321neo,Airbus,Narrowbody,2018,232,24698,AUH,Leased,1
+AIR10004,A6-EB847,AI,Air India,B77W,Boeing 777-300ER,Boeing,Widebody,2022,396,53142,AUH,Leased,1
+AIR10005,A6-FU296,ET,Ethiopian Airlines,A21N,Airbus A321neo,Airbus,Narrowbody,2010,232,21003,RUH,Leased,1
+AIR10006,A6-GJ564,LH,Lufthansa,B38M,Boeing 737 MAX 8,Boeing,Narrowbody,2019,178,28659,LHR,Leased,1
+AIR10007,A6-BV750,SQ,Singapore Airlines,B748F,Boeing 747-8F,Boeing,Freighter,2013,0,137000000,DEL,Wet Lease,1
+AIR10008,A6-GJ755,TK,Turkish Airlines,A359,Airbus A350-900,Airbus,Widebody,2025,325,32392,LHR,Owned,1
+AIR10009,A6-GJ167,FZ,flydubai,B77W,Boeing 777-300ER,Boeing,Widebody,2014,396,38622,RUH,Wet Lease,1
+AIR10010,A6-HE371,6E,IndiGo,B789,Boeing 787-9,Boeing,Widebody,2012,296,34162,DEL,Wet Lease,1
+AIR10011,A6-GM324,GF,Gulf Air,A388,Airbus A380-800,Airbus,Widebody,2012,517,51392,BOM,Owned,1
+AIR10012,A6-CX532,QR,Qatar Airways,A320,Airbus A320-200,Airbus,Narrowbody,2010,180,43216,SIN,Wet Lease,1
+AIR10013,A6-AX838,CX,Cathay Pacific,A21N,Airbus A321neo,Airbus,Narrowbody,2011,232,53190,IST,Wet Lease,1
+AIR10014,A6-GF564,QR,Qatar Airways,A21N,Airbus A321neo,Airbus,Narrowbody,2008,232,35261,DEL,Owned,0
+AIR10015,A6-EW619,QR,Qatar Airways,B789,Boeing 787-9,Boeing,Widebody,2014,296,28016,LHR,Owned,0
+AIR10016,A6-FR119,CX,Cathay Pacific,B738,Boeing 737-800,Boeing,Narrowbody,2011,189,41788,IST,Owned,1
+AIR10017,A6-BC849,LH,Lufthansa,A388,Airbus A380-800,Airbus,Widebody,2023,517,22535,DEL,Owned,1
+AIR10018,A6-CJ640,MS,EgyptAir,A35K,Airbus A350-1000,Airbus,Widebody,2021,369,31880,DEL,Wet Lease,1
+AIR10019,A6-FQ629,AF,Air France,B77L,Boeing 777F,Boeing,Freighter,2022,0,102000000,AUH,Owned,1
+AIR10020,A6-AU667,EY,Etihad Airways,B77W,Boeing 777-300ER,Boeing,Widebody,2015,396,32432,DXB,Owned,1
+AIR10021,A6-AL172,LH,Lufthansa,B38M,Boeing 737 MAX 8,Boeing,Narrowbody,2024,178,33597,IST,Wet Lease,1
+AIR10022,A6-CZ684,BA,British Airways,A35K,Airbus A350-1000,Airbus,Widebody,2023,369,33925,BOM,Leased,1
+AIR10023,A6-GM533,QR,Qatar Airways,B38M,Boeing 737 MAX 8,Boeing,Narrowbody,2021,178,48606,DXB,Wet Lease,1
+AIR10024,A6-FD354,FZ,flydubai,B77L,Boeing 777F,Boeing,Freighter,2014,0,102000000,RUH,Wet Lease,1
+AIR10025,A6-CJ573,SV,Saudia,B77L,Boeing 777F,Boeing,Freighter,2015,0,102000000,AUH,Leased,0
+AIR10026,A6-AC871,QR,Qatar Airways,B738,Boeing 737-800,Boeing,Narrowbody,2015,189,28899,SIN,Leased,1
+AIR10027,A6-AF488,BA,British Airways,B77L,Boeing 777F,Boeing,Freighter,2008,0,102000000,SIN,Leased,1
+AIR10028,A6-HE294,AF,Air France,B77L,Boeing 777F,Boeing,Freighter,2017,0,102000000,RUH,Owned,0
+AIR10029,A6-FB151,ET,Ethiopian Airlines,B738,Boeing 737-800,Boeing,Narrowbody,2023,189,50954,DEL,Owned,1
+AIR10030,A6-CC709,CX,Cathay Pacific,B38M,Boeing 737 MAX 8,Boeing,Narrowbody,2010,178,33414,SIN,Owned,0
+AIR10031,A6-AV183,LH,Lufthansa,A388,Airbus A380-800,Airbus,Widebody,2021,517,52261,LHR,Leased,1
+AIR10032,A6-EN234,KL,KLM,A321,Airbus A321-200,Airbus,Narrowbody,2017,220,47964,LHR,Owned,1
+AIR10033,A6-BC650,WY,Oman Air,A388,Airbus A380-800,Airbus,Widebody,2014,517,51153,IST,Owned,1
+AIR10034,A6-FK261,EY,Etihad Airways,A321,Airbus A321-200,Airbus,Narrowbody,2022,220,53600,IST,Wet Lease,0
+AIR10035,A6-EX206,EK,Emirates,B789,Boeing 787-9,Boeing,Widebody,2012,296,35332,AUH,Owned,0
+AIR10036,A6-EV315,SV,Saudia,A21N,Airbus A321neo,Airbus,Narrowbody,2018,232,31342,IST,Wet Lease,1
+AIR10037,A6-BW533,SQ,Singapore Airlines,B738,Boeing 737-800,Boeing,Narrowbody,2016,189,20889,DXB,Leased,1
+AIR10038,A6-HT822,SQ,Singapore Airlines,A320,Airbus A320-200,Airbus,Narrowbody,2021,180,54759,DXB,Owned,1
+AIR10039,A6-AM696,SV,Saudia,A35K,Airbus A350-1000,Airbus,Widebody,2025,369,27705,SIN,Owned,1
+AIR10040,A6-AM315,AF,Air France,B77W,Boeing 777-300ER,Boeing,Widebody,2015,396,24736,LHR,Wet Lease,1
+AIR10041,A6-CF522,SV,Saudia,A321,Airbus A321-200,Airbus,Narrowbody,2008,220,29754,LHR,Leased,1
+AIR10042,A6-BN993,SQ,Singapore Airlines,A320,Airbus A320-200,Airbus,Narrowbody,2009,180,48847,RUH,Owned,1
+AIR10043,A6-DH124,AI,Air India,A21N,Airbus A321neo,Airbus,Narrowbody,2014,232,44113,LHR,Leased,1
+AIR10044,A6-GX963,SQ,Singapore Airlines,B77W,Boeing 777-300ER,Boeing,Widebody,2025,396,39702,DXB,Owned,1
+AIR10045,A6-EB211,TK,Turkish Airlines,A388,Airbus A380-800,Airbus,Widebody,2021,517,40654,LHR,Leased,0
+AIR10046,A6-GU294,CX,Cathay Pacific,B38M,Boeing 737 MAX 8,Boeing,Narrowbody,2016,178,20908,SIN,Owned,0
+AIR10047,A6-DM541,ET,Ethiopian Airlines,B789,Boeing 787-9,Boeing,Widebody,2010,296,39639,CAI,Leased,1
+AIR10048,A6-EX518,AF,Air France,A35K,Airbus A350-1000,Airbus,Widebody,2018,369,44371,IST,Wet Lease,1
+AIR10049,A6-GX866,BA,British Airways,B77L,Boeing 777F,Boeing,Freighter,2013,0,102000000,CAI,Wet Lease,1
+AIR10050,A6-AK393,6E,IndiGo,A35K,Airbus A350-1000,Airbus,Widebody,2014,369,46173,CAI,Wet Lease,1
+AIR10051,A6-HX318,WY,Oman Air,A359,Airbus A350-900,Airbus,Widebody,2024,325,49010,DOH,Wet Lease,1
+AIR10052,A6-FC938,AF,Air France,A35K,Airbus A350-1000,Airbus,Widebody,2015,369,38343,RUH,Owned,1
+AIR10053,A6-DR725,EK,Emirates,B738,Boeing 737-800,Boeing,Narrowbody,2010,189,47846,SIN,Wet Lease,0
+AIR10054,A6-GR509,BA,British Airways,B748F,Boeing 747-8F,Boeing,Freighter,2015,0,137000000,DOH,Wet Lease,1
+AIR10055,A6-DF923,QR,Qatar Airways,B77L,Boeing 777F,Boeing,Freighter,2024,0,102000000,BOM,Owned,0
+AIR10056,A6-HE920,LH,Lufthansa,B38M,Boeing 737 MAX 8,Boeing,Narrowbody,2022,178,52808,DEL,Wet Lease,1
+AIR10057,A6-GT556,WY,Oman Air,A388,Airbus A380-800,Airbus,Widebody,2013,517,49108,BOM,Leased,1
+AIR10058,A6-HW344,SQ,Singapore Airlines,A35K,Airbus A350-1000,Airbus,Widebody,2016,369,46827,AUH,Wet Lease,1
+AIR10059,A6-FL653,LH,Lufthansa,A21N,Airbus A321neo,Airbus,Narrowbody,2010,232,27068,DOH,Owned,1
+AIR10060,A6-DC524,SV,Saudia,B748F,Boeing 747-8F,Boeing,Freighter,2021,0,137000000,LHR,Wet Lease,1
+AIR10061,A6-DP498,GF,Gulf Air,B738,Boeing 737-800,Boeing,Narrowbody,2008,189,42928,BOM,Owned,1
+AIR10062,A6-GT865,AF,Air France,B77L,Boeing 777F,Boeing,Freighter,2025,0,102000000,CAI,Owned,1
+AIR10063,A6-GR129,LH,Lufthansa,A21N,Airbus A321neo,Airbus,Narrowbody,2020,232,40028,SIN,Wet Lease,1
+AIR10064,A6-AN706,WY,Oman Air,A320,Airbus A320-200,Airbus,Narrowbody,2008,180,23501,SIN,Owned,1
+AIR10065,A6-EN435,TK,Turkish Airlines,B738,Boeing 737-800,Boeing,Narrowbody,2014,189,47799,LHR,Leased,1
+AIR10066,A6-EC581,SQ,Singapore Airlines,B77L,Boeing 777F,Boeing,Freighter,2008,0,102000000,DEL,Owned,1
+AIR10067,A6-BW141,LH,Lufthansa,B789,Boeing 787-9,Boeing,Widebody,2008,296,34205,RUH,Owned,0
+AIR10068,A6-CR785,SV,Saudia,A321,Airbus A321-200,Airbus,Narrowbody,2011,220,54960,RUH,Leased,1
+AIR10069,A6-BF418,AI,Air India,A320,Airbus A320-200,Airbus,Narrowbody,2011,180,19682,IST,Wet Lease,1
+AIR10070,A6-DC706,6E,IndiGo,B748F,Boeing 747-8F,Boeing,Freighter,2015,0,137000000,AUH,Wet Lease,1
+AIR10071,A6-AM645,QR,Qatar Airways,A388,Airbus A380-800,Airbus,Widebody,2021,517,42285,AUH,Wet Lease,1
+AIR10072,A6-HD543,EK,Emirates,B77L,Boeing 777F,Boeing,Freighter,2019,0,102000000,BOM,Wet Lease,1
+AIR10073,A6-EV927,GF,Gulf Air,A320,Airbus A320-200,Airbus,Narrowbody,2025,180,49686,BOM,Leased,0
+AIR10074,A6-DC385,SQ,Singapore Airlines,B77W,Boeing 777-300ER,Boeing,Widebody,2022,396,33981,BOM,Wet Lease,0
+AIR10075,A6-AR971,6E,IndiGo,B77W,Boeing 777-300ER,Boeing,Widebody,2018,396,29917,BOM,Owned,1
+AIR10076,A6-EV818,SQ,Singapore Airlines,B77W,Boeing 777-300ER,Boeing,Widebody,2016,396,54424,DXB,Wet Lease,1
+AIR10077,A6-GR668,EY,Etihad Airways,A321,Airbus A321-200,Airbus,Narrowbody,2015,220,49201,BOM,Leased,1
+AIR10078,A6-DN808,EY,Etihad Airways,A21N,Airbus A321neo,Airbus,Narrowbody,2015,232,38067,CAI,Leased,1
+AIR10079,A6-FP863,ET,Ethiopian Airlines,A35K,Airbus A350-1000,Airbus,Widebody,2025,369,39678,LHR,Wet Lease,1
+AIR10080,A6-EH223,SQ,Singapore Airlines,A21N,Airbus A321neo,Airbus,Narrowbody,2014,232,38679,AUH,Wet Lease,0
+AIR10081,A6-DZ595,TK,Turkish Airlines,A321,Airbus A321-200,Airbus,Narrowbody,2016,220,52382,CAI,Leased,1
+AIR10082,A6-DM283,BA,British Airways,A21N,Airbus A321neo,Airbus,Narrowbody,2017,232,18927,DEL,Owned,1
+AIR10083,A6-EY229,FZ,flydubai,B738,Boeing 737-800,Boeing,Narrowbody,2023,189,24723,DXB,Wet Lease,1
+AIR10084,A6-HL288,MS,EgyptAir,A359,Airbus A350-900,Airbus,Widebody,2009,325,34546,BOM,Owned,1
+AIR10085,A6-BU744,6E,IndiGo,A359,Airbus A350-900,Airbus,Widebody,2009,325,27943,DOH,Wet Lease,1
+AIR10086,A6-BT882,EY,Etihad Airways,A321,Airbus A321-200,Airbus,Narrowbody,2021,220,32790,DEL,Leased,1
+AIR10087,A6-GK682,WY,Oman Air,A21N,Airbus A321neo,Airbus,Narrowbody,2009,232,24503,RUH,Wet Lease,1
+AIR10088,A6-BF345,SQ,Singapore Airlines,B789,Boeing 787-9,Boeing,Widebody,2013,296,54175,AUH,Owned,1
+AIR10089,A6-HK133,GF,Gulf Air,A359,Airbus A350-900,Airbus,Widebody,2015,325,36881,IST,Wet Lease,1
+AIR10090,A6-DJ906,EY,Etihad Airways,B789,Boeing 787-9,Boeing,Widebody,2014,296,45861,AUH,Wet Lease,1
+AIR10091,A6-CC161,SV,Saudia,A21N,Airbus A321neo,Airbus,Narrowbody,2013,232,38159,CAI,Wet Lease,0
+AIR10092,A6-BQ805,AF,Air France,A359,Airbus A350-900,Airbus,Widebody,2017,325,44378,IST,Wet Lease,0
+AIR10093,A6-BV140,MS,EgyptAir,A359,Airbus A350-900,Airbus,Widebody,2021,325,39123,CAI,Leased,1
+AIR10094,A6-AX941,EY,Etihad Airways,A321,Airbus A321-200,Airbus,Narrowbody,2016,220,20636,DOH,Leased,0
+AIR10095,A6-CU546,WY,Oman Air,A21N,Airbus A321neo,Airbus,Narrowbody,2023,232,23979,BOM,Leased,1
+AIR10096,A6-BF437,KL,KLM,B77W,Boeing 777-300ER,Boeing,Widebody,2021,396,50471,IST,Wet Lease,1
+AIR10097,A6-HC422,ET,Ethiopian Airlines,B738,Boeing 737-800,Boeing,Narrowbody,2016,189,39186,AUH,Leased,0
+AIR10098,A6-HP155,EK,Emirates,B789,Boeing 787-9,Boeing,Widebody,2014,296,51976,LHR,Wet Lease,1
+AIR10099,A6-DJ662,WY,Oman Air,B738,Boeing 737-800,Boeing,Narrowbody,2012,189,36876,BOM,Wet Lease,1
+AIR10100,A6-DY262,QR,Qatar Airways,B738,Boeing 737-800,Boeing,Narrowbody,2017,189,54099,DXB,Wet Lease,1
+AIR10101,A6-BQ220,EY,Etihad Airways,A321,Airbus A321-200,Airbus,Narrowbody,2012,220,50661,IST,Wet Lease,1
+AIR10102,A6-HH567,GF,Gulf Air,A359,Airbus A350-900,Airbus,Widebody,2025,325,27479,SIN,Owned,0
+AIR10103,A6-CC382,CX,Cathay Pacific,B748F,Boeing 747-8F,Boeing,Freighter,2021,0,137000000,LHR,Wet Lease,1
+AIR10104,A6-EU693,EK,Emirates,A21N,Airbus A321neo,Airbus,Narrowbody,2023,232,27738,BOM,Wet Lease,1
+AIR10105,A6-GQ429,AI,Air India,B77W,Boeing 777-300ER,Boeing,Widebody,2014,396,33650,CAI,Leased,1
+AIR10106,A6-FZ584,GF,Gulf Air,B738,Boeing 737-800,Boeing,Narrowbody,2020,189,43302,DOH,Leased,1
+AIR10107,A6-FD995,SV,Saudia,A35K,Airbus A350-1000,Airbus,Widebody,2022,369,24534,DEL,Leased,1
+AIR10108,A6-CC580,SV,Saudia,B77L,Boeing 777F,Boeing,Freighter,2016,0,102000000,LHR,Wet Lease,1
+AIR10109,A6-GL741,EY,Etihad Airways,B77W,Boeing 777-300ER,Boeing,Widebody,2023,396,53456,DXB,Wet Lease,1
+AIR10110,A6-EH864,LH,Lufthansa,B789,Boeing 787-9,Boeing,Widebody,2010,296,46440,AUH,Wet Lease,1
+AIR10111,A6-EA147,WY,Oman Air,A320,Airbus A320-200,Airbus,Narrowbody,2018,180,21677,IST,Leased,1
+AIR10112,A6-DS521,GF,Gulf Air,A320,Airbus A320-200,Airbus,Narrowbody,2013,180,29140,DOH,Owned,0
+AIR10113,A6-DR697,6E,IndiGo,A388,Airbus A380-800,Airbus,Widebody,2012,517,33216,BOM,Wet Lease,1
+AIR10114,A6-AQ394,WY,Oman Air,A21N,Airbus A321neo,Airbus,Narrowbody,2025,232,28353,AUH,Leased,1
+AIR10115,A6-GY356,AF,Air France,B789,Boeing 787-9,Boeing,Widebody,2022,296,37799,RUH,Leased,1
+AIR10116,A6-GU467,QR,Qatar Airways,A321,Airbus A321-200,Airbus,Narrowbody,2017,220,37348,DXB,Wet Lease,1
+AIR10117,A6-AV863,SQ,Singapore Airlines,B738,Boeing 737-800,Boeing,Narrowbody,2023,189,36756,RUH,Wet Lease,1
+AIR10118,A6-DV356,LH,Lufthansa,B789,Boeing 787-9,Boeing,Widebody,2012,296,24367,DXB,Leased,1
+AIR10119,A6-FZ234,FZ,flydubai,A388,Airbus A380-800,Airbus,Widebody,2010,517,37340,LHR,Wet Lease,1
+AIR10120,A6-CT997,TK,Turkish Airlines,A321,Airbus A321-200,Airbus,Narrowbody,2019,220,52789,DEL,Leased,1
+AIR10121,A6-EZ991,SQ,Singapore Airlines,A359,Airbus A350-900,Airbus,Widebody,2018,325,25547,BOM,Owned,1
+AIR10122,A6-GT474,LH,Lufthansa,B789,Boeing 787-9,Boeing,Widebody,2010,296,43858,DXB,Leased,0
+AIR10123,A6-FX866,QR,Qatar Airways,A359,Airbus A350-900,Airbus,Widebody,2016,325,42970,LHR,Owned,1
+AIR10124,A6-FV326,MS,EgyptAir,B738,Boeing 737-800,Boeing,Narrowbody,2010,189,48426,IST,Wet Lease,1
+AIR10125,A6-AB411,QR,Qatar Airways,A320,Airbus A320-200,Airbus,Narrowbody,2023,180,25610,AUH,Owned,0
+AIR10126,A6-HM786,SV,Saudia,B77L,Boeing 777F,Boeing,Freighter,2025,0,102000000,SIN,Wet Lease,1
+AIR10127,A6-BR730,GF,Gulf Air,B789,Boeing 787-9,Boeing,Widebody,2021,296,36333,DXB,Wet Lease,1
+AIR10128,A6-HH975,BA,British Airways,A359,Airbus A350-900,Airbus,Widebody,2019,325,24511,LHR,Wet Lease,1
+AIR10129,A6-EG225,FZ,flydubai,B77L,Boeing 777F,Boeing,Freighter,2022,0,102000000,AUH,Wet Lease,1
+AIR10130,A6-FH228,EK,Emirates,B738,Boeing 737-800,Boeing,Narrowbody,2014,189,22496,DEL,Owned,0
+AIR10131,A6-FE907,BA,British Airways,A321,Airbus A321-200,Airbus,Narrowbody,2008,220,36171,DOH,Owned,0
+AIR10132,A6-BX987,SQ,Singapore Airlines,A320,Airbus A320-200,Airbus,Narrowbody,2008,180,26637,DXB,Leased,1
+AIR10133,A6-CJ153,KL,KLM,B738,Boeing 737-800,Boeing,Narrowbody,2012,189,45588,DEL,Owned,1
+AIR10134,A6-FS707,MS,EgyptAir,A359,Airbus A350-900,Airbus,Widebody,2011,325,47622,DEL,Owned,0
+AIR10135,A6-EQ758,FZ,flydubai,B748F,Boeing 747-8F,Boeing,Freighter,2008,0,137000000,DXB,Leased,1
+AIR10136,A6-BR829,GF,Gulf Air,B789,Boeing 787-9,Boeing,Widebody,2022,296,22816,AUH,Leased,0
+AIR10137,A6-CJ739,SV,Saudia,B38M,Boeing 737 MAX 8,Boeing,Narrowbody,2025,178,39311,SIN,Wet Lease,0
+AIR10138,A6-GD912,AF,Air France,A359,Airbus A350-900,Airbus,Widebody,2011,325,54132,RUH,Leased,1
+AIR10139,A6-FQ508,LH,Lufthansa,B77L,Boeing 777F,Boeing,Freighter,2021,0,102000000,AUH,Leased,1
+AIR10140,A6-EM256,KL,KLM,B789,Boeing 787-9,Boeing,Widebody,2023,296,22399,AUH,Owned,1
+AIR10141,A6-FE669,GF,Gulf Air,B38M,Boeing 737 MAX 8,Boeing,Narrowbody,2009,178,54804,DEL,Leased,1
+AIR10142,A6-GZ152,GF,Gulf Air,B77W,Boeing 777-300ER,Boeing,Widebody,2017,396,38476,LHR,Owned,0
+AIR10143,A6-CX593,CX,Cathay Pacific,A321,Airbus A321-200,Airbus,Narrowbody,2015,220,25092,LHR,Wet Lease,1
+AIR10144,A6-DP965,QR,Qatar Airways,A21N,Airbus A321neo,Airbus,Narrowbody,2025,232,54486,DXB,Wet Lease,1
+AIR10145,A6-EY880,EK,Emirates,A320,Airbus A320-200,Airbus,Narrowbody,2017,180,40270,LHR,Owned,1
+AIR10146,A6-GC245,SV,Saudia,A388,Airbus A380-800,Airbus,Widebody,2008,517,24013,DEL,Owned,1
+AIR10147,A6-FF478,GF,Gulf Air,A359,Airbus A350-900,Airbus,Widebody,2017,325,39258,CAI,Wet Lease,1
+AIR10148,A6-CV150,FZ,flydubai,A320,Airbus A320-200,Airbus,Narrowbody,2010,180,35832,BOM,Wet Lease,1
+AIR10149,A6-HP379,MS,EgyptAir,A388,Airbus A380-800,Airbus,Widebody,2014,517,51577,AUH,Leased,1
+AIR10150,A6-HS783,QR,Qatar Airways,A21N,Airbus A321neo,Airbus,Narrowbody,2017,232,20976,RUH,Leased,0
+AIR10151,A6-DK316,FZ,flydubai,B738,Boeing 737-800,Boeing,Narrowbody,2012,189,34745,IST,Leased,1
+AIR10152,A6-GF232,EK,Emirates,A359,Airbus A350-900,Airbus,Widebody,2020,325,52903,RUH,Wet Lease,0
+AIR10153,A6-GZ143,AI,Air India,B38M,Boeing 737 MAX 8,Boeing,Narrowbody,2021,178,19228,BOM,Owned,1
+AIR10154,A6-GY755,GF,Gulf Air,A388,Airbus A380-800,Airbus,Widebody,2021,517,36973,AUH,Leased,1
+AIR10155,A6-HY470,KL,KLM,A320,Airbus A320-200,Airbus,Narrowbody,2010,180,46620,AUH,Owned,1
+AIR10156,A6-BN991,6E,IndiGo,A35K,Airbus A350-1000,Airbus,Widebody,2017,369,40250,RUH,Leased,1
+AIR10157,A6-BS622,EY,Etihad Airways,A35K,Airbus A350-1000,Airbus,Widebody,2014,369,40896,LHR,Wet Lease,1
+AIR10158,A6-CJ302,LH,Lufthansa,B38M,Boeing 737 MAX 8,Boeing,Narrowbody,2013,178,28018,AUH,Owned,1
+AIR10159,A6-HX678,WY,Oman Air,A388,Airbus A380-800,Airbus,Widebody,2018,517,38718,DOH,Leased,1
+AIR10160,A6-EJ705,MS,EgyptAir,A359,Airbus A350-900,Airbus,Widebody,2009,325,41064,DEL,Owned,1
+AIR10161,A6-AB477,WY,Oman Air,A359,Airbus A350-900,Airbus,Widebody,2017,325,23028,AUH,Wet Lease,0
+AIR10162,A6-HU667,CX,Cathay Pacific,B77L,Boeing 777F,Boeing,Freighter,2009,0,102000000,BOM,Wet Lease,1
+AIR10163,A6-HS254,KL,KLM,A388,Airbus A380-800,Airbus,Widebody,2009,517,47525,AUH,Leased,1
+AIR10164,A6-CB353,CX,Cathay Pacific,B789,Boeing 787-9,Boeing,Widebody,2022,296,46797,DEL,Wet Lease,0
+AIR10165,A6-FK496,TK,Turkish Airlines,B77W,Boeing 777-300ER,Boeing,Widebody,2021,396,40175,CAI,Owned,1
+AIR10166,A6-BT794,EY,Etihad Airways,B77W,Boeing 777-300ER,Boeing,Widebody,2020,396,36621,IST,Wet Lease,0
+AIR10167,A6-BU779,SV,Saudia,B77W,Boeing 777-300ER,Boeing,Widebody,2012,396,40925,IST,Wet Lease,1
+AIR10168,A6-BK672,SV,Saudia,A388,Airbus A380-800,Airbus,Widebody,2020,517,39527,DOH,Wet Lease,0
+AIR10169,A6-GS470,EY,Etihad Airways,B789,Boeing 787-9,Boeing,Widebody,2008,296,41763,IST,Owned,1
+AIR10170,A6-DH240,KL,KLM,A359,Airbus A350-900,Airbus,Widebody,2012,325,23057,IST,Owned,0
+AIR10171,A6-AX444,ET,Ethiopian Airlines,B748F,Boeing 747-8F,Boeing,Freighter,2012,0,137000000,CAI,Leased,1
+AIR10172,A6-CZ548,TK,Turkish Airlines,A320,Airbus A320-200,Airbus,Narrowbody,2009,180,44926,LHR,Wet Lease,1
+AIR10173,A6-EZ902,WY,Oman Air,A388,Airbus A380-800,Airbus,Widebody,2022,517,33335,DEL,Owned,1
+AIR10174,A6-FX684,MS,EgyptAir,A321,Airbus A321-200,Airbus,Narrowbody,2022,220,48256,IST,Leased,0
+AIR10175,A6-CG920,CX,Cathay Pacific,B77L,Boeing 777F,Boeing,Freighter,2012,0,102000000,IST,Owned,1
+AIR10176,A6-BY966,AI,Air India,A35K,Airbus A350-1000,Airbus,Widebody,2024,369,26170,IST,Owned,1
+AIR10177,A6-CP193,SQ,Singapore Airlines,A359,Airbus A350-900,Airbus,Widebody,2015,325,47565,LHR,Owned,1
+AIR10178,A6-FH495,FZ,flydubai,B77L,Boeing 777F,Boeing,Freighter,2010,0,102000000,LHR,Owned,1
+AIR10179,A6-FE240,KL,KLM,B38M,Boeing 737 MAX 8,Boeing,Narrowbody,2009,178,36800,BOM,Wet Lease,1
+AIR10180,A6-AC119,MS,EgyptAir,A359,Airbus A350-900,Airbus,Widebody,2016,325,32133,DOH,Wet Lease,0
+AIR10181,A6-BK343,CX,Cathay Pacific,B77L,Boeing 777F,Boeing,Freighter,2017,0,102000000,AUH,Owned,1
+AIR10182,A6-HC213,GF,Gulf Air,B789,Boeing 787-9,Boeing,Widebody,2023,296,53130,DXB,Wet Lease,0
+AIR10183,A6-CK539,LH,Lufthansa,B748F,Boeing 747-8F,Boeing,Freighter,2008,0,137000000,CAI,Leased,1
+AIR10184,A6-BS469,GF,Gulf Air,A320,Airbus A320-200,Airbus,Narrowbody,2010,180,52475,DEL,Wet Lease,0
+AIR10185,A6-GR144,ET,Ethiopian Airlines,B738,Boeing 737-800,Boeing,Narrowbody,2020,189,42464,IST,Wet Lease,1
+AIR10186,A6-FH850,AI,Air India,B38M,Boeing 737 MAX 8,Boeing,Narrowbody,2011,178,39791,DOH,Owned,1
+AIR10187,A6-CX575,ET,Ethiopian Airlines,B77W,Boeing 777-300ER,Boeing,Widebody,2023,396,29945,DOH,Owned,1
+AIR10188,A6-DB910,FZ,flydubai,A21N,Airbus A321neo,Airbus,Narrowbody,2014,232,20746,LHR,Leased,0
+AIR10189,A6-HJ137,6E,IndiGo,A35K,Airbus A350-1000,Airbus,Widebody,2014,369,36750,LHR,Owned,1
+AIR10190,A6-FP509,SQ,Singapore Airlines,B38M,Boeing 737 MAX 8,Boeing,Narrowbody,2022,178,43339,LHR,Owned,1
+AIR10191,A6-EC844,MS,EgyptAir,B77W,Boeing 777-300ER,Boeing,Widebody,2021,396,23172,SIN,Wet Lease,1
+AIR10192,A6-FD181,ET,Ethiopian Airlines,A21N,Airbus A321neo,Airbus,Narrowbody,2018,232,37375,IST,Leased,0
+AIR10193,A6-HM557,GF,Gulf Air,A320,Airbus A320-200,Airbus,Narrowbody,2009,180,41105,CAI,Leased,1
+AIR10194,A6-GM625,FZ,flydubai,B38M,Boeing 737 MAX 8,Boeing,Narrowbody,2013,178,20040,DOH,Wet Lease,1
+AIR10195,A6-BH897,FZ,flydubai,A320,Airbus A320-200,Airbus,Narrowbody,2019,180,41733,SIN,Wet Lease,1
+AIR10196,A6-HM480,SV,Saudia,B789,Boeing 787-9,Boeing,Widebody,2022,296,23038,CAI,Owned,0
+AIR10197,A6-FW385,AI,Air India,B77L,Boeing 777F,Boeing,Freighter,2015,0,102000000,AUH,Owned,1
+AIR10198,A6-GT220,MS,EgyptAir,A35K,Airbus A350-1000,Airbus,Widebody,2016,369,35058,BOM,Owned,0
+AIR10199,A6-HG225,AF,Air France,B748F,Boeing 747-8F,Boeing,Freighter,2012,0,137000000,AUH,Leased,1
+AIR10200,A6-FX455,WY,Oman Air,B38M,Boeing 737 MAX 8,Boeing,Narrowbody,2010,178,54044,DEL,Leased,1
+AIR10201,A6-CM620,TK,Turkish Airlines,B748F,Boeing 747-8F,Boeing,Freighter,2015,0,137000000,AUH,Owned,1
+AIR10202,A6-AM667,LH,Lufthansa,A359,Airbus A350-900,Airbus,Widebody,2019,325,48631,DEL,Owned,0
+AIR10203,A6-EN834,EY,Etihad Airways,B38M,Boeing 737 MAX 8,Boeing,Narrowbody,2023,178,52451,SIN,Leased,0
+AIR10204,A6-FW175,EY,Etihad Airways,A320,Airbus A320-200,Airbus,Narrowbody,2022,180,48528,DEL,Leased,1
+AIR10205,A6-CE543,ET,Ethiopian Airlines,B789,Boeing 787-9,Boeing,Widebody,2024,296,21631,AUH,Wet Lease,1
+AIR10206,A6-CL826,AF,Air France,A320,Airbus A320-200,Airbus,Narrowbody,2015,180,40676,DEL,Leased,1
+AIR10207,A6-EE740,SQ,Singapore Airlines,A321,Airbus A321-200,Airbus,Narrowbody,2017,220,52962,AUH,Wet Lease,1
+AIR10208,A6-FU142,SV,Saudia,A320,Airbus A320-200,Airbus,Narrowbody,2008,180,23323,DXB,Wet Lease,0
+AIR10209,A6-DU526,SQ,Singapore Airlines,B789,Boeing 787-9,Boeing,Widebody,2008,296,50639,DEL,Leased,1
+AIR10210,A6-GK564,MS,EgyptAir,A321,Airbus A321-200,Airbus,Narrowbody,2010,220,21926,DOH,Leased,1
+AIR10211,A6-DL721,MS,EgyptAir,A359,Airbus A350-900,Airbus,Widebody,2012,325,38485,LHR,Wet Lease,1
+AIR10212,A6-FS675,6E,IndiGo,A320,Airbus A320-200,Airbus,Narrowbody,2011,180,38913,RUH,Leased,1
+AIR10213,A6-DE199,SQ,Singapore Airlines,A359,Airbus A350-900,Airbus,Widebody,2009,325,37019,SIN,Wet Lease,1
+AIR10214,A6-FU838,LH,Lufthansa,A320,Airbus A320-200,Airbus,Narrowbody,2018,180,30440,DOH,Leased,0
+AIR10215,A6-ER123,WY,Oman Air,A359,Airbus A350-900,Airbus,Widebody,2010,325,43771,DEL,Leased,1
+AIR10216,A6-FB151,BA,British Airways,A388,Airbus A380-800,Airbus,Widebody,2017,517,50433,CAI,Wet Lease,1
+AIR10217,A6-AD541,AF,Air France,A35K,Airbus A350-1000,Airbus,Widebody,2012,369,35332,LHR,Leased,1
+AIR10218,A6-AU675,FZ,flydubai,B77L,Boeing 777F,Boeing,Freighter,2014,0,102000000,LHR,Wet Lease,1
+AIR10219,A6-HT386,EY,Etihad Airways,B77L,Boeing 777F,Boeing,Freighter,2011,0,102000000,DOH,Owned,1
+AIR10220,A6-FE303,AI,Air India,B77W,Boeing 777-300ER,Boeing,Widebody,2024,396,44305,DEL,Owned,1
+AIR10221,A6-FR631,FZ,flydubai,A320,Airbus A320-200,Airbus,Narrowbody,2022,180,27760,CAI,Wet Lease,1
+AIR10222,A6-FF502,KL,KLM,A388,Airbus A380-800,Airbus,Widebody,2017,517,40044,DEL,Wet Lease,0
+AIR10223,A6-ER935,MS,EgyptAir,B748F,Boeing 747-8F,Boeing,Freighter,2008,0,137000000,LHR,Leased,1
+AIR10224,A6-EZ993,GF,Gulf Air,A388,Airbus A380-800,Airbus,Widebody,2008,517,49102,IST,Wet Lease,0
+AIR10225,A6-AU591,LH,Lufthansa,B748F,Boeing 747-8F,Boeing,Freighter,2013,0,137000000,DEL,Wet Lease,0
+AIR10226,A6-DB686,6E,IndiGo,A320,Airbus A320-200,Airbus,Narrowbody,2011,180,30503,DXB,Leased,1
+AIR10227,A6-GY308,GF,Gulf Air,A320,Airbus A320-200,Airbus,Narrowbody,2021,180,50887,CAI,Leased,1
+AIR10228,A6-DT432,SV,Saudia,A35K,Airbus A350-1000,Airbus,Widebody,2023,369,52437,SIN,Leased,1
+AIR10229,A6-FT462,WY,Oman Air,A35K,Airbus A350-1000,Airbus,Widebody,2016,369,49731,RUH,Owned,1
+AIR10230,A6-DK889,ET,Ethiopian Airlines,A21N,Airbus A321neo,Airbus,Narrowbody,2017,232,31584,BOM,Leased,1
+AIR10231,A6-EK224,AI,Air India,A35K,Airbus A350-1000,Airbus,Widebody,2025,369,42883,SIN,Leased,1
+AIR10232,A6-EY180,AF,Air France,B738,Boeing 737-800,Boeing,Narrowbody,2019,189,46991,IST,Wet Lease,1
+AIR10233,A6-ET812,BA,British Airways,A321,Airbus A321-200,Airbus,Narrowbody,2016,220,26996,AUH,Wet Lease,0
+AIR10234,A6-AX643,LH,Lufthansa,A321,Airbus A321-200,Airbus,Narrowbody,2015,220,33259,DXB,Owned,1
+AIR10235,A6-HD797,KL,KLM,B748F,Boeing 747-8F,Boeing,Freighter,2012,0,137000000,DXB,Wet Lease,1
+AIR10236,A6-HR766,GF,Gulf Air,B789,Boeing 787-9,Boeing,Widebody,2014,296,36824,LHR,Leased,1
+AIR10237,A6-DT856,EY,Etihad Airways,B789,Boeing 787-9,Boeing,Widebody,2009,296,29473,SIN,Owned,1
+AIR10238,A6-CZ993,6E,IndiGo,A359,Airbus A350-900,Airbus,Widebody,2017,325,20455,DXB,Leased,0
+AIR10239,A6-EQ756,QR,Qatar Airways,B77W,Boeing 777-300ER,Boeing,Widebody,2025,396,52361,BOM,Owned,0
+AIR10240,A6-DD438,WY,Oman Air,A21N,Airbus A321neo,Airbus,Narrowbody,2013,232,48075,IST,Wet Lease,1
+AIR10241,A6-FK681,EK,Emirates,B748F,Boeing 747-8F,Boeing,Freighter,2014,0,137000000,DOH,Wet Lease,1
+AIR10242,A6-FC510,GF,Gulf Air,A35K,Airbus A350-1000,Airbus,Widebody,2011,369,30109,DOH,Leased,1
+AIR10243,A6-EN341,LH,Lufthansa,B738,Boeing 737-800,Boeing,Narrowbody,2022,189,35497,LHR,Leased,0
+AIR10244,A6-FY341,EK,Emirates,A21N,Airbus A321neo,Airbus,Narrowbody,2009,232,25747,BOM,Leased,1
+AIR10245,A6-EY220,6E,IndiGo,B789,Boeing 787-9,Boeing,Widebody,2017,296,42087,CAI,Owned,1
+AIR10246,A6-CQ865,SV,Saudia,A359,Airbus A350-900,Airbus,Widebody,2019,325,45252,DEL,Leased,0
+AIR10247,A6-BS557,BA,British Airways,A321,Airbus A321-200,Airbus,Narrowbody,2024,220,41709,AUH,Wet Lease,1
+AIR10248,A6-DU649,FZ,flydubai,A35K,Airbus A350-1000,Airbus,Widebody,2012,369,28783,LHR,Wet Lease,1
+AIR10249,A6-DY697,QR,Qatar Airways,B789,Boeing 787-9,Boeing,Widebody,2023,296,23959,DEL,Leased,1
+AIR10250,A6-GQ677,WY,Oman Air,A320,Airbus A320-200,Airbus,Narrowbody,2009,180,54621,BOM,Wet Lease,1
+AIR10251,A6-EA863,EK,Emirates,B77L,Boeing 777F,Boeing,Freighter,2014,0,102000000,CAI,Owned,1
+AIR10252,A6-BT161,GF,Gulf Air,B77W,Boeing 777-300ER,Boeing,Widebody,2010,396,48937,DXB,Leased,1
+AIR10253,A6-GM491,TK,Turkish Airlines,A320,Airbus A320-200,Airbus,Narrowbody,2022,180,42739,SIN,Owned,0
+AIR10254,A6-FD282,SV,Saudia,B789,Boeing 787-9,Boeing,Widebody,2025,296,43759,DEL,Owned,1
+AIR10255,A6-EQ789,EK,Emirates,B738,Boeing 737-800,Boeing,Narrowbody,2025,189,45795,DEL,Leased,1
+AIR10256,A6-FE382,LH,Lufthansa,A359,Airbus A350-900,Airbus,Widebody,2014,325,25395,DXB,Wet Lease,1
+AIR10257,A6-DC203,EK,Emirates,A321,Airbus A321-200,Airbus,Narrowbody,2009,220,47257,CAI,Wet Lease,1
+AIR10258,A6-AN549,LH,Lufthansa,B748F,Boeing 747-8F,Boeing,Freighter,2015,0,137000000,DEL,Owned,1
+AIR10259,A6-EH935,SV,Saudia,A35K,Airbus A350-1000,Airbus,Widebody,2018,369,39015,RUH,Leased,1
+AIR10260,A6-GK381,CX,Cathay Pacific,A321,Airbus A321-200,Airbus,Narrowbody,2009,220,54485,CAI,Wet Lease,1
+AIR10261,A6-HB452,GF,Gulf Air,A35K,Airbus A350-1000,Airbus,Widebody,2020,369,52371,LHR,Wet Lease,1
+AIR10262,A6-EN288,GF,Gulf Air,A320,Airbus A320-200,Airbus,Narrowbody,2025,180,49032,RUH,Owned,1
+AIR10263,A6-AT522,SV,Saudia,A359,Airbus A350-900,Airbus,Widebody,2021,325,54522,DEL,Owned,1
+AIR10264,A6-DL762,LH,Lufthansa,A21N,Airbus A321neo,Airbus,Narrowbody,2010,232,47477,LHR,Owned,0
+AIR10265,A6-EN789,BA,British Airways,B738,Boeing 737-800,Boeing,Narrowbody,2009,189,22769,RUH,Wet Lease,0
+AIR10266,A6-DL410,BA,British Airways,A359,Airbus A350-900,Airbus,Widebody,2008,325,31881,RUH,Wet Lease,1
+AIR10267,A6-DN345,MS,EgyptAir,A321,Airbus A321-200,Airbus,Narrowbody,2025,220,39077,IST,Leased,1
+AIR10268,A6-FK367,ET,Ethiopian Airlines,B789,Boeing 787-9,Boeing,Widebody,2019,296,51607,BOM,Leased,1
+AIR10269,A6-DM420,MS,EgyptAir,B77W,Boeing 777-300ER,Boeing,Widebody,2021,396,20996,CAI,Owned,1
+AIR10270,A6-GK256,EK,Emirates,A21N,Airbus A321neo,Airbus,Narrowbody,2014,232,39618,RUH,Leased,0
+AIR10271,A6-FJ881,LH,Lufthansa,A359,Airbus A350-900,Airbus,Widebody,2023,325,50151,BOM,Owned,1
+AIR10272,A6-HF655,TK,Turkish Airlines,A320,Airbus A320-200,Airbus,Narrowbody,2009,180,52337,DXB,Owned,1
+AIR10273,A6-CW336,EK,Emirates,B77L,Boeing 777F,Boeing,Freighter,2010,0,102000000,DOH,Owned,1
+AIR10274,A6-FB732,CX,Cathay Pacific,A359,Airbus A350-900,Airbus,Widebody,2023,325,49972,DXB,Owned,0
+AIR10275,A6-AA642,ET,Ethiopian Airlines,B77L,Boeing 777F,Boeing,Freighter,2016,0,102000000,DEL,Leased,1
+AIR10276,A6-GF209,CX,Cathay Pacific,B748F,Boeing 747-8F,Boeing,Freighter,2011,0,137000000,DEL,Owned,1
+AIR10277,A6-EM373,BA,British Airways,A388,Airbus A380-800,Airbus,Widebody,2020,517,23178,LHR,Leased,1
+AIR10278,A6-DK800,LH,Lufthansa,B748F,Boeing 747-8F,Boeing,Freighter,2010,0,137000000,DXB,Owned,1
+AIR10279,A6-HB752,6E,IndiGo,B77L,Boeing 777F,Boeing,Freighter,2008,0,102000000,DOH,Owned,1
+AIR10280,A6-FU978,GF,Gulf Air,B789,Boeing 787-9,Boeing,Widebody,2011,296,52613,DXB,Owned,1
+AIR10281,A6-AC800,MS,EgyptAir,A21N,Airbus A321neo,Airbus,Narrowbody,2016,232,53588,CAI,Wet Lease,1
+AIR10282,A6-AG701,TK,Turkish Airlines,B77W,Boeing 777-300ER,Boeing,Widebody,2012,396,44102,AUH,Leased,1
+AIR10283,A6-GX653,LH,Lufthansa,A388,Airbus A380-800,Airbus,Widebody,2018,517,43155,DOH,Wet Lease,1
+AIR10284,A6-FB200,CX,Cathay Pacific,B748F,Boeing 747-8F,Boeing,Freighter,2021,0,137000000,RUH,Owned,1
+AIR10285,A6-AW379,6E,IndiGo,B77W,Boeing 777-300ER,Boeing,Widebody,2022,396,50152,RUH,Leased,0
+AIR10286,A6-CX699,6E,IndiGo,B77L,Boeing 777F,Boeing,Freighter,2020,0,102000000,AUH,Wet Lease,1
+AIR10287,A6-BC374,LH,Lufthansa,B748F,Boeing 747-8F,Boeing,Freighter,2012,0,137000000,SIN,Wet Lease,1
+AIR10288,A6-FD193,6E,IndiGo,B77W,Boeing 777-300ER,Boeing,Widebody,2008,396,38202,BOM,Leased,1
+AIR10289,A6-BF541,QR,Qatar Airways,A320,Airbus A320-200,Airbus,Narrowbody,2022,180,54502,DEL,Wet Lease,1
+AIR10290,A6-BM667,QR,Qatar Airways,B738,Boeing 737-800,Boeing,Narrowbody,2010,189,39261,SIN,Owned,1
+AIR10291,A6-BZ672,GF,Gulf Air,B77L,Boeing 777F,Boeing,Freighter,2015,0,102000000,CAI,Wet Lease,1
+AIR10292,A6-CJ408,6E,IndiGo,A320,Airbus A320-200,Airbus,Narrowbody,2016,180,50317,DOH,Owned,1
+AIR10293,A6-GK595,GF,Gulf Air,A21N,Airbus A321neo,Airbus,Narrowbody,2010,232,41666,IST,Owned,1
+AIR10294,A6-BE411,BA,British Airways,A359,Airbus A350-900,Airbus,Widebody,2008,325,43932,LHR,Wet Lease,1
+AIR10295,A6-FP935,KL,KLM,A359,Airbus A350-900,Airbus,Widebody,2012,325,37689,LHR,Wet Lease,1
+AIR10296,A6-CN426,MS,EgyptAir,B77W,Boeing 777-300ER,Boeing,Widebody,2017,396,50178,CAI,Owned,1
+AIR10297,A6-GM216,6E,IndiGo,A21N,Airbus A321neo,Airbus,Narrowbody,2014,232,53758,DOH,Wet Lease,0
+AIR10298,A6-HY314,EK,Emirates,B748F,Boeing 747-8F,Boeing,Freighter,2022,0,137000000,IST,Wet Lease,1
+AIR10299,A6-HE748,GF,Gulf Air,B789,Boeing 787-9,Boeing,Widebody,2017,296,33861,IST,Wet Lease,1
+AIR10300,A6-BQ712,GF,Gulf Air,B77L,Boeing 777F,Boeing,Freighter,2023,0,102000000,CAI,Leased,0
+AIR10301,A6-GT137,CX,Cathay Pacific,B748F,Boeing 747-8F,Boeing,Freighter,2019,0,137000000,DEL,Wet Lease,1
+AIR10302,A6-FF762,QR,Qatar Airways,A321,Airbus A321-200,Airbus,Narrowbody,2009,220,54911,SIN,Leased,1
+AIR10303,A6-BJ327,QR,Qatar Airways,B738,Boeing 737-800,Boeing,Narrowbody,2024,189,51999,DEL,Wet Lease,0
+AIR10304,A6-FN574,LH,Lufthansa,A359,Airbus A350-900,Airbus,Widebody,2024,325,27879,LHR,Owned,1
+AIR10305,A6-GC218,QR,Qatar Airways,A21N,Airbus A321neo,Airbus,Narrowbody,2012,232,40828,IST,Leased,1
+AIR10306,A6-HM587,BA,British Airways,A35K,Airbus A350-1000,Airbus,Widebody,2011,369,46715,BOM,Leased,1
+AIR10307,A6-BA969,AF,Air France,B738,Boeing 737-800,Boeing,Narrowbody,2018,189,25167,DOH,Wet Lease,1
+AIR10308,A6-CL673,CX,Cathay Pacific,A320,Airbus A320-200,Airbus,Narrowbody,2021,180,48281,RUH,Leased,1
+AIR10309,A6-GN129,TK,Turkish Airlines,B789,Boeing 787-9,Boeing,Widebody,2014,296,47463,CAI,Leased,1
+AIR10310,A6-DG385,EK,Emirates,B748F,Boeing 747-8F,Boeing,Freighter,2010,0,137000000,CAI,Owned,0
+AIR10311,A6-FG568,TK,Turkish Airlines,B77W,Boeing 777-300ER,Boeing,Widebody,2011,396,35193,BOM,Wet Lease,1
+AIR10312,A6-GU216,6E,IndiGo,A388,Airbus A380-800,Airbus,Widebody,2019,517,41067,BOM,Wet Lease,1
+AIR10313,A6-BX237,AF,Air France,A388,Airbus A380-800,Airbus,Widebody,2018,517,25724,RUH,Leased,1
+AIR10314,A6-CS497,TK,Turkish Airlines,B77W,Boeing 777-300ER,Boeing,Widebody,2021,396,27035,CAI,Leased,1
+AIR10315,A6-CT270,TK,Turkish Airlines,A359,Airbus A350-900,Airbus,Widebody,2023,325,36929,DOH,Owned,1
+AIR10316,A6-AM109,WY,Oman Air,A388,Airbus A380-800,Airbus,Widebody,2023,517,26947,RUH,Leased,0
+AIR10317,A6-HP801,CX,Cathay Pacific,B789,Boeing 787-9,Boeing,Widebody,2023,296,45238,BOM,Leased,1
+AIR10318,A6-AH399,EY,Etihad Airways,A388,Airbus A380-800,Airbus,Widebody,2009,517,36012,RUH,Wet Lease,1
+AIR10319,A6-HT623,TK,Turkish Airlines,A359,Airbus A350-900,Airbus,Widebody,2011,325,25484,IST,Wet Lease,1
+AIR10320,A6-HT323,ET,Ethiopian Airlines,B738,Boeing 737-800,Boeing,Narrowbody,2021,189,24711,RUH,Leased,1
+AIR10321,A6-FC549,WY,Oman Air,A21N,Airbus A321neo,Airbus,Narrowbody,2011,232,33528,RUH,Wet Lease,0
+AIR10322,A6-GF730,AI,Air India,B748F,Boeing 747-8F,Boeing,Freighter,2012,0,137000000,RUH,Owned,1
+AIR10323,A6-EV651,AI,Air India,A35K,Airbus A350-1000,Airbus,Widebody,2013,369,39210,IST,Leased,0
+AIR10324,A6-BE868,SQ,Singapore Airlines,A35K,Airbus A350-1000,Airbus,Widebody,2021,369,21885,IST,Wet Lease,1
+AIR10325,A6-CY429,SV,Saudia,A321,Airbus A321-200,Airbus,Narrowbody,2015,220,43736,BOM,Owned,0
+AIR10326,A6-GN562,SQ,Singapore Airlines,B789,Boeing 787-9,Boeing,Widebody,2010,296,24101,SIN,Wet Lease,1
+AIR10327,A6-HL695,AI,Air India,A359,Airbus A350-900,Airbus,Widebody,2008,325,24104,BOM,Wet Lease,1
+AIR10328,A6-GG539,EY,Etihad Airways,A35K,Airbus A350-1000,Airbus,Widebody,2014,369,50421,IST,Leased,1
+AIR10329,A6-CU972,KL,KLM,A35K,Airbus A350-1000,Airbus,Widebody,2023,369,40527,DXB,Owned,1
+AIR10330,A6-BF551,WY,Oman Air,B738,Boeing 737-800,Boeing,Narrowbody,2022,189,18044,SIN,Owned,1
+AIR10331,A6-EC770,AF,Air France,A320,Airbus A320-200,Airbus,Narrowbody,2019,180,34409,AUH,Leased,1
+AIR10332,A6-EZ816,FZ,flydubai,B77L,Boeing 777F,Boeing,Freighter,2015,0,102000000,SIN,Wet Lease,1
+AIR10333,A6-DR179,QR,Qatar Airways,B738,Boeing 737-800,Boeing,Narrowbody,2012,189,32823,DEL,Wet Lease,1
+AIR10334,A6-FD980,EK,Emirates,B738,Boeing 737-800,Boeing,Narrowbody,2021,189,26662,BOM,Owned,1
+AIR10335,A6-BD420,6E,IndiGo,B38M,Boeing 737 MAX 8,Boeing,Narrowbody,2019,178,37611,DOH,Leased,1
+AIR10336,A6-AV765,SV,Saudia,B38M,Boeing 737 MAX 8,Boeing,Narrowbody,2013,178,46842,LHR,Wet Lease,1
+AIR10337,A6-HG188,SV,Saudia,B77L,Boeing 777F,Boeing,Freighter,2011,0,102000000,DOH,Owned,0
+AIR10338,A6-GL910,6E,IndiGo,B77W,Boeing 777-300ER,Boeing,Widebody,2012,396,34238,IST,Wet Lease,1
+AIR10339,A6-EY127,LH,Lufthansa,A35K,Airbus A350-1000,Airbus,Widebody,2017,369,31464,DEL,Wet Lease,0
+AIR10340,A6-GK761,BA,British Airways,B748F,Boeing 747-8F,Boeing,Freighter,2009,0,137000000,RUH,Leased,1
+AIR10341,A6-HW708,QR,Qatar Airways,A321,Airbus A321-200,Airbus,Narrowbody,2010,220,52621,DXB,Leased,1
+AIR10342,A6-GM659,SV,Saudia,B77L,Boeing 777F,Boeing,Freighter,2013,0,102000000,BOM,Owned,1
+AIR10343,A6-EG140,EY,Etihad Airways,B738,Boeing 737-800,Boeing,Narrowbody,2009,189,44081,DEL,Leased,0
+AIR10344,A6-GC755,GF,Gulf Air,B77L,Boeing 777F,Boeing,Freighter,2025,0,102000000,DEL,Wet Lease,1
+AIR10345,A6-EC623,SQ,Singapore Airlines,B38M,Boeing 737 MAX 8,Boeing,Narrowbody,2014,178,28182,DEL,Leased,1
+AIR10346,A6-GZ966,EY,Etihad Airways,A21N,Airbus A321neo,Airbus,Narrowbody,2015,232,21794,RUH,Owned,1
+AIR10347,A6-AK782,QR,Qatar Airways,A359,Airbus A350-900,Airbus,Widebody,2013,325,25827,DXB,Wet Lease,1
+AIR10348,A6-HM635,EK,Emirates,A320,Airbus A320-200,Airbus,Narrowbody,2024,180,34990,DOH,Leased,1
+AIR10349,A6-BA443,SQ,Singapore Airlines,B748F,Boeing 747-8F,Boeing,Freighter,2021,0,137000000,IST,Wet Lease,1
+AIR10350,A6-BR566,SQ,Singapore Airlines,B748F,Boeing 747-8F,Boeing,Freighter,2024,0,137000000,LHR,Owned,1
+AIR10351,A6-CJ891,TK,Turkish Airlines,B77W,Boeing 777-300ER,Boeing,Widebody,2011,396,25558,RUH,Wet Lease,0
+AIR10352,A6-AH147,EK,Emirates,B738,Boeing 737-800,Boeing,Narrowbody,2023,189,41853,SIN,Owned,1
+AIR10353,A6-GH429,FZ,flydubai,A35K,Airbus A350-1000,Airbus,Widebody,2015,369,45279,LHR,Leased,1
+AIR10354,A6-AF328,AI,Air India,B38M,Boeing 737 MAX 8,Boeing,Narrowbody,2024,178,21009,SIN,Owned,1
+AIR10355,A6-FC666,AF,Air France,A21N,Airbus A321neo,Airbus,Narrowbody,2022,232,18522,LHR,Owned,1
+AIR10356,A6-DQ477,AF,Air France,B748F,Boeing 747-8F,Boeing,Freighter,2023,0,137000000,RUH,Wet Lease,0
+AIR10357,A6-AP124,LH,Lufthansa,A320,Airbus A320-200,Airbus,Narrowbody,2015,180,53490,LHR,Wet Lease,1
+AIR10358,A6-GZ844,KL,KLM,B738,Boeing 737-800,Boeing,Narrowbody,2017,189,24812,RUH,Wet Lease,1
+AIR10359,A6-AE828,GF,Gulf Air,A359,Airbus A350-900,Airbus,Widebody,2016,325,24096,DXB,Owned,0
+AIR10360,A6-FQ865,GF,Gulf Air,B748F,Boeing 747-8F,Boeing,Freighter,2010,0,137000000,CAI,Owned,0
+AIR10361,A6-GC706,SV,Saudia,B789,Boeing 787-9,Boeing,Widebody,2009,296,46507,DOH,Owned,1
+AIR10362,A6-GY951,SQ,Singapore Airlines,B77W,Boeing 777-300ER,Boeing,Widebody,2018,396,38844,BOM,Leased,1
+AIR10363,A6-CU211,EY,Etihad Airways,A321,Airbus A321-200,Airbus,Narrowbody,2012,220,24924,DOH,Leased,1
+AIR10364,A6-BT466,KL,KLM,B77L,Boeing 777F,Boeing,Freighter,2014,0,102000000,BOM,Leased,1
+AIR10365,A6-BF926,SQ,Singapore Airlines,B38M,Boeing 737 MAX 8,Boeing,Narrowbody,2017,178,20643,RUH,Leased,1
+AIR10366,A6-DM505,EY,Etihad Airways,B748F,Boeing 747-8F,Boeing,Freighter,2024,0,137000000,DXB,Wet Lease,1
+AIR10367,A6-AN975,SQ,Singapore Airlines,A320,Airbus A320-200,Airbus,Narrowbody,2022,180,54434,DEL,Owned,1
+AIR10368,A6-CD112,WY,Oman Air,B38M,Boeing 737 MAX 8,Boeing,Narrowbody,2009,178,32567,DOH,Owned,1
+AIR10369,A6-BU700,AI,Air India,B789,Boeing 787-9,Boeing,Widebody,2016,296,22914,DXB,Owned,1
+AIR10370,A6-BL225,WY,Oman Air,A320,Airbus A320-200,Airbus,Narrowbody,2009,180,48211,DXB,Owned,0
+AIR10371,A6-GR130,GF,Gulf Air,B748F,Boeing 747-8F,Boeing,Freighter,2020,0,137000000,SIN,Owned,1
+AIR10372,A6-EJ556,BA,British Airways,A320,Airbus A320-200,Airbus,Narrowbody,2012,180,20270,CAI,Wet Lease,0
+AIR10373,A6-ER521,LH,Lufthansa,B789,Boeing 787-9,Boeing,Widebody,2025,296,49393,DXB,Owned,1
+AIR10374,A6-GG758,6E,IndiGo,A320,Airbus A320-200,Airbus,Narrowbody,2024,180,34328,DEL,Owned,1
+AIR10375,A6-HM679,AI,Air India,A359,Airbus A350-900,Airbus,Widebody,2024,325,39076,SIN,Leased,1
+AIR10376,A6-DA930,EK,Emirates,B77W,Boeing 777-300ER,Boeing,Widebody,2016,396,21839,BOM,Wet Lease,1
+AIR10377,A6-BH772,LH,Lufthansa,A320,Airbus A320-200,Airbus,Narrowbody,2015,180,35467,DEL,Wet Lease,1
+AIR10378,A6-GM959,LH,Lufthansa,A388,Airbus A380-800,Airbus,Widebody,2013,517,29540,RUH,Wet Lease,1
+AIR10379,A6-AY817,AI,Air India,A388,Airbus A380-800,Airbus,Widebody,2019,517,54936,DOH,Wet Lease,1
+AIR10380,A6-EF602,MS,EgyptAir,A35K,Airbus A350-1000,Airbus,Widebody,2009,369,23915,DXB,Owned,0
+AIR10381,A6-HA439,LH,Lufthansa,B738,Boeing 737-800,Boeing,Narrowbody,2014,189,26551,LHR,Wet Lease,1
+AIR10382,A6-AE700,KL,KLM,B738,Boeing 737-800,Boeing,Narrowbody,2012,189,25269,DEL,Leased,1
+AIR10383,A6-GU203,AI,Air India,B748F,Boeing 747-8F,Boeing,Freighter,2018,0,137000000,IST,Leased,1
+AIR10384,A6-GW598,TK,Turkish Airlines,B748F,Boeing 747-8F,Boeing,Freighter,2018,0,137000000,DOH,Wet Lease,0
+AIR10385,A6-CN414,AI,Air India,A321,Airbus A321-200,Airbus,Narrowbody,2017,220,26345,DOH,Wet Lease,1
+AIR10386,A6-AF716,6E,IndiGo,A388,Airbus A380-800,Airbus,Widebody,2018,517,32476,CAI,Owned,1
+AIR10387,A6-BH455,SV,Saudia,B77W,Boeing 777-300ER,Boeing,Widebody,2018,396,29002,AUH,Wet Lease,1
+AIR10388,A6-EG355,WY,Oman Air,B738,Boeing 737-800,Boeing,Narrowbody,2010,189,40969,IST,Owned,1
+AIR10389,A6-HZ529,FZ,flydubai,B77L,Boeing 777F,Boeing,Freighter,2013,0,102000000,SIN,Leased,1
+AIR10390,A6-GD948,AI,Air India,A35K,Airbus A350-1000,Airbus,Widebody,2023,369,32783,DOH,Leased,1
+AIR10391,A6-AL367,FZ,flydubai,A21N,Airbus A321neo,Airbus,Narrowbody,2011,232,22862,LHR,Owned,1
+AIR10392,A6-BT195,TK,Turkish Airlines,B748F,Boeing 747-8F,Boeing,Freighter,2018,0,137000000,CAI,Wet Lease,1
+AIR10393,A6-CV544,EK,Emirates,B77L,Boeing 777F,Boeing,Freighter,2013,0,102000000,DXB,Owned,1
+AIR10394,A6-GY667,BA,British Airways,A321,Airbus A321-200,Airbus,Narrowbody,2025,220,35384,IST,Leased,1
+AIR10395,A6-GU662,QR,Qatar Airways,B738,Boeing 737-800,Boeing,Narrowbody,2023,189,28065,DXB,Leased,1
+AIR10396,A6-EX740,GF,Gulf Air,B38M,Boeing 737 MAX 8,Boeing,Narrowbody,2023,178,31085,AUH,Owned,1
+AIR10397,A6-EC584,TK,Turkish Airlines,B789,Boeing 787-9,Boeing,Widebody,2011,296,38208,SIN,Leased,1
+AIR10398,A6-GF479,SQ,Singapore Airlines,B38M,Boeing 737 MAX 8,Boeing,Narrowbody,2020,178,42209,DOH,Leased,1
+AIR10399,A6-HJ331,SQ,Singapore Airlines,A359,Airbus A350-900,Airbus,Widebody,2016,325,54978,DXB,Owned,1
+AIR10400,A6-FT523,EY,Etihad Airways,B789,Boeing 787-9,Boeing,Widebody,2015,296,54280,DXB,Leased,0
+AIR10401,A6-HU341,GF,Gulf Air,A35K,Airbus A350-1000,Airbus,Widebody,2023,369,37585,AUH,Leased,1
+AIR10402,A6-CD875,CX,Cathay Pacific,A388,Airbus A380-800,Airbus,Widebody,2022,517,29329,DOH,Owned,1
+AIR10403,A6-GC799,SV,Saudia,B738,Boeing 737-800,Boeing,Narrowbody,2021,189,31232,DOH,Wet Lease,1
+AIR10404,A6-BC497,KL,KLM,B748F,Boeing 747-8F,Boeing,Freighter,2025,0,137000000,SIN,Wet Lease,1
+AIR10405,A6-HA905,SQ,Singapore Airlines,A35K,Airbus A350-1000,Airbus,Widebody,2024,369,45498,AUH,Leased,1
+AIR10406,A6-BD676,SV,Saudia,A388,Airbus A380-800,Airbus,Widebody,2011,517,36749,DEL,Leased,1
+AIR10407,A6-HU723,SQ,Singapore Airlines,B77L,Boeing 777F,Boeing,Freighter,2023,0,102000000,DXB,Owned,1
+AIR10408,A6-GB505,6E,IndiGo,A320,Airbus A320-200,Airbus,Narrowbody,2018,180,33569,DXB,Wet Lease,1
+AIR10409,A6-AL937,SQ,Singapore Airlines,B77W,Boeing 777-300ER,Boeing,Widebody,2017,396,38378,IST,Leased,1
+AIR10410,A6-EZ553,LH,Lufthansa,A320,Airbus A320-200,Airbus,Narrowbody,2018,180,35656,SIN,Wet Lease,1
+AIR10411,A6-DP858,BA,British Airways,A359,Airbus A350-900,Airbus,Widebody,2023,325,51849,LHR,Owned,0
+AIR10412,A6-EY618,TK,Turkish Airlines,B38M,Boeing 737 MAX 8,Boeing,Narrowbody,2020,178,26889,DEL,Wet Lease,1
+AIR10413,A6-DB355,TK,Turkish Airlines,A321,Airbus A321-200,Airbus,Narrowbody,2009,220,47913,DXB,Leased,1
+AIR10414,A6-HS506,SQ,Singapore Airlines,B77W,Boeing 777-300ER,Boeing,Widebody,2011,396,20002,RUH,Leased,1
+AIR10415,A6-HU664,WY,Oman Air,A320,Airbus A320-200,Airbus,Narrowbody,2019,180,40560,DOH,Leased,1
+AIR10416,A6-GB266,AF,Air France,B738,Boeing 737-800,Boeing,Narrowbody,2014,189,32506,RUH,Wet Lease,1
+AIR10417,A6-GS120,SQ,Singapore Airlines,B789,Boeing 787-9,Boeing,Widebody,2008,296,49070,DOH,Wet Lease,1
+AIR10418,A6-EV924,EK,Emirates,A321,Airbus A321-200,Airbus,Narrowbody,2017,220,36047,SIN,Leased,1
+AIR10419,A6-DQ409,WY,Oman Air,A21N,Airbus A321neo,Airbus,Narrowbody,2024,232,44027,CAI,Owned,1
