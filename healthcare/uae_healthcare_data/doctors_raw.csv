@@ -1,0 +1,86 @@
+doctor_id,doctor_name,specialty,department,facility_id,years_experience,employment_type,license_status
+D0001,Dr. Grace Brown,Pulmonology,Dermatology,F004,28,Part Time,Active
+D0002,Dr. James Green,Pediatrics,Endocrinology,F004,8,Part Time,Expiring Soon
+D0003,Dr. Omar Williams,Gastroenterology,Urology,F004,22,Full Time,Active
+D0004,Dr. Omar Taylor,Psychiatry,Urology,F007,27,Visiting,Active
+D0005,Dr. Noah Young,Nephrology,Pediatrics,F005,14,Visiting,Active
+D0006,Dr. Olivia Carter,Neurology,Emergency,F008,30,Part Time,Active
+D0007,Dr. Lucas Wilson,Oncology,Endocrinology,F005,8,Part Time,Active
+D0008,Dr. Olivia Taylor,Physiotherapy,ENT,F001,7,Full Time,Active
+D0009,Dr. Maya Clark,Nephrology,Dermatology,F008,26,Part Time,Active
+D0010,Dr. Mia Brown,Pediatrics,Radiology,F003,21,Full Time,Active
+D0011,Dr. Olivia Khan,Pediatrics,Nephrology,F007,20,Full Time,Active
+D0012,Dr. Mia Khan,General Medicine,Cardiology,F004,8,Part Time,Expiring Soon
+D0013,Dr. Lucas Walker,Neurology,Orthopedics,F007,27,Part Time,Active
+D0014,Dr. James Khan,Psychiatry,Urology,F003,26,Part Time,Active
+D0015,Dr. Arjun Thomas,General Medicine,Endocrinology,F003,10,Visiting,Active
+D0016,Dr. Mia Hassan,Neurology,Dermatology,F004,25,Visiting,Active
+D0017,Dr. Riya Hall,Dermatology,General Medicine,F001,8,Part Time,Active
+D0018,Dr. Noah Johnson,Physiotherapy,Pulmonology,F008,4,Visiting,Active
+D0019,Dr. Liam Walker,Dermatology,Dermatology,F003,11,Full Time,Active
+D0020,Dr. Noah Walker,Urology,Gastroenterology,F008,25,Full Time,Expiring Soon
+D0021,Dr. Yusuf Scott,Emergency,Nephrology,F005,15,Full Time,Active
+D0022,Dr. James Wilson,Endocrinology,Ophthalmology,F006,22,Visiting,Active
+D0023,Dr. Layla Walker,Pediatrics,Emergency,F003,12,Visiting,Active
+D0024,Dr. Sophia Johnson,Nephrology,Endocrinology,F006,14,Part Time,Active
+D0025,Dr. Leo Wilson,Radiology,Pediatrics,F004,17,Full Time,Active
+D0026,Dr. Lucas King,Neurology,Dermatology,F002,6,Full Time,Active
+D0027,Dr. Noah Smith,Radiology,Psychiatry,F001,9,Visiting,Active
+D0028,Dr. Leo Young,Urology,Endocrinology,F002,16,Full Time,Expiring Soon
+D0029,Dr. Omar Baker,Endocrinology,General Medicine,F003,13,Full Time,Active
+D0030,Dr. Leo Martin,Dermatology,Nephrology,F002,17,Full Time,Active
+D0031,Dr. Sophia Johnson,Emergency,Ophthalmology,F005,9,Full Time,Expiring Soon
+D0032,Dr. Sophia Williams,Cardiology,ENT,F005,6,Full Time,Active
+D0033,Dr. Daniel Williams,Ophthalmology,Nephrology,F005,20,Visiting,Expiring Soon
+D0034,Dr. David Brown,Oncology,Cardiology,F004,8,Part Time,Active
+D0035,Dr. Omar Walker,Cardiology,Pulmonology,F008,18,Visiting,Active
+D0036,Dr. Aarav Wilson,Psychiatry,Cardiology,F003,2,Part Time,Expiring Soon
+D0037,Dr. Arjun Allen,ENT,Neurology,F006,8,Visiting,Expiring Soon
+D0038,Dr. Amelia Wilson,Dermatology,Ophthalmology,F007,22,Visiting,Active
+D0039,Dr. Sophia Wright,Nephrology,Urology,F004,10,Full Time,Expiring Soon
+D0040,Dr. James Hall,Emergency,Nephrology,F003,7,Part Time,Active
+D0041,Dr. Aarav Lewis,Neurology,Ophthalmology,F006,19,Full Time,Active
+D0042,Dr. Priya Wright,Pediatrics,Cardiology,F006,20,Visiting,Active
+D0043,Dr. Olivia King,Pulmonology,Orthopedics,F002,12,Part Time,Active
+D0044,Dr. Noah Johnson,Nephrology,Nephrology,F007,9,Part Time,Active
+D0045,Dr. Lucas Green,Pediatrics,Urology,F003,28,Visiting,Active
+D0046,Dr. Hana Nelson,Dermatology,Endocrinology,F007,14,Full Time,Active
+D0047,Dr. Hana Wilson,Radiology,Cardiology,F006,5,Full Time,Active
+D0048,Dr. Sofia Smith,General Medicine,Physiotherapy,F001,3,Part Time,Active
+D0049,Dr. Leo Williams,Neurology,Neurology,F003,29,Full Time,Active
+D0050,Dr. Riya Williams,Neurology,ENT,F005,18,Visiting,Active
+D0051,Dr. Leo Martin,Physiotherapy,Pediatrics,F007,19,Part Time,Expiring Soon
+D0052,Dr. Daniel Anderson,Cardiology,Orthopedics,F002,18,Part Time,Active
+D0053,Dr. Layla Young,Endocrinology,Ophthalmology,F005,11,Full Time,Active
+D0054,Dr. Noah Carter,Ophthalmology,Dermatology,F008,16,Visiting,Expiring Soon
+D0055,Dr. Aisha Thomas,Radiology,Nephrology,F007,22,Part Time,Active
+D0056,Dr. David Clark,Pulmonology,Orthopedics,F007,25,Full Time,Active
+D0057,Dr. Omar Green,Dermatology,Orthopedics,F003,24,Part Time,Active
+D0058,Dr. Sophia Patel,Oncology,Dermatology,F001,11,Visiting,Active
+D0059,Dr. Noah Anderson,Dermatology,Gastroenterology,F004,27,Full Time,Active
+D0060,Dr. Sofia Hall,Radiology,Orthopedics,F002,17,Visiting,Expiring Soon
+D0061,Dr. Olivia Nelson,Urology,Gastroenterology,F002,22,Full Time,Active
+D0062,Dr. Emma Adams,Physiotherapy,Cardiology,F001,9,Part Time,Expiring Soon
+D0063,Dr. Maya Khan,Dermatology,Cardiology,F001,2,Part Time,Active
+D0064,Dr. Sofia Williams,Physiotherapy,Nephrology,F004,19,Part Time,Active
+D0065,Dr. David Smith,Cardiology,Nephrology,F001,12,Full Time,Active
+D0066,Dr. Aisha Allen,General Medicine,Physiotherapy,F001,13,Visiting,Active
+D0067,Dr. James Lewis,Dermatology,Endocrinology,F001,16,Part Time,Expiring Soon
+D0068,Dr. Sophia Walker,Urology,General Medicine,F004,7,Visiting,Active
+D0069,Dr. Grace Allen,Ophthalmology,Oncology,F004,28,Part Time,Expiring Soon
+D0070,Dr. Grace Adams,Neurology,Radiology,F006,22,Full Time,Expiring Soon
+D0071,Dr. Sophia Clark,Psychiatry,Orthopedics,F004,15,Visiting,Active
+D0072,Dr. Arjun Smith,Cardiology,Neurology,F004,6,Visiting,Active
+D0073,Dr. Mia Taylor,Pediatrics,Orthopedics,F004,13,Full Time,Expiring Soon
+D0074,Dr. Sofia Wright,Neurology,Radiology,F008,12,Visiting,Active
+D0075,Dr. Daniel Hall,Emergency,Ophthalmology,F002,22,Full Time,Expiring Soon
+D0076,Dr. Arjun Scott,ENT,Dermatology,F001,22,Visiting,Active
+D0077,Dr. David Scott,Gastroenterology,General Medicine,F002,21,Full Time,Expiring Soon
+D0078,Dr. Nora Walker,Urology,Orthopedics,F008,18,Visiting,Active
+D0079,Dr. Sara King,Urology,Physiotherapy,F004,19,Visiting,Active
+D0080,Dr. Sara Green,Emergency,Dermatology,F001,24,Visiting,Active
+D0081,Dr. Leo Clark,Ophthalmology,ENT,F007,19,Part Time,Active
+D0082,Dr. Nora Martin,Orthopedics,Pediatrics,F006,16,Full Time,Active
+D0083,Dr. Nora Allen,Dermatology,Nephrology,F006,9,Visiting,Active
+D0084,Dr. Hana Lewis,Cardiology,Psychiatry,F005,30,Full Time,Active
+D0085,Dr. Lucas Wilson,Emergency,Pediatrics,F007,15,Visiting,Active

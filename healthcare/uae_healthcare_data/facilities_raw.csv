@@ -1,0 +1,9 @@
+facility_id,facility_name,city,facility_type,bed_capacity
+F001,Abu Dhabi Central Hospital,Abu Dhabi,Clinic,627
+F002,Khalifa Medical Center,Sharjah,Clinic,62
+F003,Al Ain Specialty Hospital,Abu Dhabi,Specialty Center,649
+F004,Dubai Medical City,Sharjah,Clinic,549
+F005,Marina Clinic,Al Ain,Specialty Center,400
+F006,Mussafah Hospital,Al Ain,Clinic,322
+F007,Yas Health Center,Abu Dhabi,Specialty Center,238
+F008,Reem Specialist Center,Al Ain,Hospital,460

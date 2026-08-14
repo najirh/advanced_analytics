@@ -1,0 +1,10 @@
+file,column,meaning,classification
+encounters_raw.csv,encounter_id,Business key for an encounter,Fact
+encounters_raw.csv,patient_id,Patient surrogate key,PII-sensitive
+encounters_raw.csv,doctor_id,Provider key; includes orphan-key test cases,Dimension FK
+encounters_raw.csv,appointment_datetime,Scheduled encounter timestamp,Datetime
+encounters_raw.csv,wait_time_minutes,Arrival-to-provider wait duration; contains invalid negatives,Quality test
+encounters_raw.csv,satisfaction_score,1–5 patient score; contains invalid 9 values,Quality test
+patients_raw.csv,patient_name,Synthetic patient display name,Sensitive
+lab_results_raw.csv,result_value,Synthetic lab result,Clinical
+medications_raw.csv,medication_name,Synthetic medication event,Clinical
